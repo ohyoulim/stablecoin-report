@@ -1,0 +1,764 @@
+<!DOCTYPE html>
+<html lang="ko"><head>
+<script src="stablecoin_presentation_files/libs/clipboard/clipboard.min.js"></script>
+<script src="stablecoin_presentation_files/libs/quarto-html/tabby.min.js"></script>
+<script src="stablecoin_presentation_files/libs/quarto-html/popper.min.js"></script>
+<script src="stablecoin_presentation_files/libs/quarto-html/tippy.umd.min.js"></script>
+<link href="stablecoin_presentation_files/libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="stablecoin_presentation_files/libs/quarto-html/light-border.css" rel="stylesheet">
+<link href="stablecoin_presentation_files/libs/quarto-html/quarto-syntax-highlighting-587c61ba64f3a5504c4d52d930310e48.css" rel="stylesheet" id="quarto-text-highlighting-styles"><meta charset="utf-8">
+  <meta name="generator" content="quarto-1.8.26">
+
+  <meta name="author" content="Gemini">
+  <title>스테이블코인: 기회와 리스크, 그리고 미래</title>
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, minimal-ui">
+  <link rel="stylesheet" href="stablecoin_presentation_files/libs/revealjs/dist/reset.css">
+  <link rel="stylesheet" href="stablecoin_presentation_files/libs/revealjs/dist/reveal.css">
+  <style>
+    code{white-space: pre-wrap;}
+    span.smallcaps{font-variant: small-caps;}
+    div.columns{display: flex; gap: min(4vw, 1.5em);}
+    div.column{flex: auto; overflow-x: auto;}
+    div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+    ul.task-list{list-style: none;}
+    ul.task-list li input[type="checkbox"] {
+      width: 0.8em;
+      margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+      vertical-align: middle;
+    }
+  </style>
+  <link rel="stylesheet" href="stablecoin_presentation_files/libs/revealjs/dist/theme/quarto-534cd8e3a96973385dffff3f4709048d.css">
+  <link href="stablecoin_presentation_files/libs/revealjs/plugin/quarto-line-highlight/line-highlight.css" rel="stylesheet">
+  <link href="stablecoin_presentation_files/libs/revealjs/plugin/reveal-menu/menu.css" rel="stylesheet">
+  <link href="stablecoin_presentation_files/libs/revealjs/plugin/reveal-menu/quarto-menu.css" rel="stylesheet">
+  <link href="stablecoin_presentation_files/libs/revealjs/plugin/reveal-chalkboard/font-awesome/css/all.css" rel="stylesheet">
+  <link href="stablecoin_presentation_files/libs/revealjs/plugin/reveal-chalkboard/style.css" rel="stylesheet">
+  <link href="stablecoin_presentation_files/libs/revealjs/plugin/quarto-support/footer.css" rel="stylesheet">
+  <style type="text/css">
+    .reveal div.sourceCode {
+      margin: 0;
+      overflow: auto;
+    }
+    .reveal div.hanging-indent {
+      margin-left: 1em;
+      text-indent: -1em;
+    }
+    .reveal .slide:not(.center) {
+      height: 100%;
+    }
+    .reveal .slide.scrollable {
+      overflow-y: auto;
+    }
+    .reveal .footnotes {
+      height: 100%;
+      overflow-y: auto;
+    }
+    .reveal .slide .absolute {
+      position: absolute;
+      display: block;
+    }
+    .reveal .footnotes ol {
+      counter-reset: ol;
+      list-style-type: none; 
+      margin-left: 0;
+    }
+    .reveal .footnotes ol li:before {
+      counter-increment: ol;
+      content: counter(ol) ". "; 
+    }
+    .reveal .footnotes ol li > p:first-child {
+      display: inline-block;
+    }
+    .reveal .slide ul,
+    .reveal .slide ol {
+      margin-bottom: 0.5em;
+    }
+    .reveal .slide ul li,
+    .reveal .slide ol li {
+      margin-top: 0.4em;
+      margin-bottom: 0.2em;
+    }
+    .reveal .slide ul[role="tablist"] li {
+      margin-bottom: 0;
+    }
+    .reveal .slide ul li > *:first-child,
+    .reveal .slide ol li > *:first-child {
+      margin-block-start: 0;
+    }
+    .reveal .slide ul li > *:last-child,
+    .reveal .slide ol li > *:last-child {
+      margin-block-end: 0;
+    }
+    .reveal .slide .columns:nth-child(3) {
+      margin-block-start: 0.8em;
+    }
+    .reveal blockquote {
+      box-shadow: none;
+    }
+    .reveal .tippy-content>* {
+      margin-top: 0.2em;
+      margin-bottom: 0.7em;
+    }
+    .reveal .tippy-content>*:last-child {
+      margin-bottom: 0.2em;
+    }
+    .reveal .slide > img.stretch.quarto-figure-center,
+    .reveal .slide > img.r-stretch.quarto-figure-center {
+      display: block;
+      margin-left: auto;
+      margin-right: auto; 
+    }
+    .reveal .slide > img.stretch.quarto-figure-left,
+    .reveal .slide > img.r-stretch.quarto-figure-left  {
+      display: block;
+      margin-left: 0;
+      margin-right: auto; 
+    }
+    .reveal .slide > img.stretch.quarto-figure-right,
+    .reveal .slide > img.r-stretch.quarto-figure-right  {
+      display: block;
+      margin-left: auto;
+      margin-right: 0; 
+    }
+  </style>
+</head>
+<body class="quarto-light">
+  <div class="reveal">
+    <div class="slides">
+
+<section id="title-slide" class="quarto-title-block center">
+  <h1 class="title">스테이블코인: 기회와 리스크, 그리고 미래</h1>
+
+<div class="quarto-title-authors">
+<div class="quarto-title-author">
+<div class="quarto-title-author-name">
+Gemini 
+</div>
+</div>
+</div>
+
+</section>
+<section id="스테이블코인-기회와-리스크-그리고-미래" class="slide level2">
+<h2>스테이블코인: 기회와 리스크, 그리고 미래</h2>
+<h3 id="주요-규제-기관-보고서-기반-분석">주요 규제 기관 보고서 기반 분석</h3>
+<aside class="notes">
+<p>안녕하십니까. 오늘 ’스테이블코인: 기회와 리스크, 그리고 미래’라는 주제로 발표를 시작하겠습니다. 본 발표는 미국 재무부, 국제결제은행 등 주요 기관들의 보고서를 기반으로 스테이블코인의 현재와 미래를 조망하고, 기업의 활용 전략에 대해 논의하고자 합니다. (30초)</p>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+</section>
+<section id="part-1.-스테이블코인이란-무엇인가" class="slide level2">
+<h2>Part 1. 스테이블코인이란 무엇인가?</h2>
+<blockquote>
+<p>암호화폐 시장의 ’달러’이자, 전통 금융과 디지털 자산을 잇는 다리</p>
+</blockquote>
+<ul>
+<li><strong>정의</strong>: 달러 등 법정화폐에 가치를 1:1로 고정(Pegging)한 디지털 자산</li>
+<li><strong>핵심 역할</strong>:
+<ul>
+<li>암호화폐 시장의 변동성 회피 수단</li>
+<li>거래소 내 기축 통화 (빠르고 저렴한 거래 지원)</li>
+<li>디파이(DeFi) 생태계의 핵심 구성 요소</li>
+</ul></li>
+</ul>
+<div class="footer">
+<p>암호화폐의 불안정성을 보완하며 디지털 금융의 핵심 인프라로 부상</p>
+</div>
+<aside class="notes">
+<p>먼저 스테이블코인이 무엇인지 간단히 짚고 넘어가겠습니다. 스테이블코인은 이름 그대로 ’안정적인 코인’으로, 가치가 1달러에 고정된 디지털 자산입니다. 변동성이 큰 암호화폐 시장에서 ’안전 자산’의 역할을 하며, 거래소에서는 달러처럼 쓰여 거래를 원활하게 합니다. 또한, 최근 급성장하는 탈중앙화 금융, 즉 디파이의 기반이 되는 핵심 요소입니다. (1분)</p>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+</section>
+<section id="part-2.-양립하는-두-개의-시선" class="slide level2">
+<h2>Part 2. 양립하는 두 개의 시선</h2>
+<blockquote>
+<p>주요 기관들은 스테이블코인을 어떻게 바라보고 있는가?</p>
+</blockquote>
+<div class="columns">
+<div class="column" style="width:50%;">
+<h3 id="위험하니-규제-틀-안으로">“위험하니, 규제 틀 안으로”</h3>
+<h4 id="미국-재무부-u.s.-treasury">🇺🇸 미국 재무부 (U.S. Treasury)</h4>
+<ul>
+<li><strong>관점</strong>: 잠재력은 인정하지만, 감독 부재로 인한 금융 안정 리스크가 더 크다.</li>
+<li><strong>해법</strong>: ’은행’과 동일한 수준의 강력한 연방 규제 틀 안으로 편입시켜야 한다.</li>
+<li><strong>핵심 조치</strong>: 발행사는 은행으로, 관련 생태계는 연방 감독 대상으로.</li>
+</ul>
+</div><div class="column" style="width:50%;">
+<h3 id="근본적-결함-대안은-cbdc">“근본적 결함, 대안은 CBDC”</h3>
+<h4 id="국제결제은행-bis">🏦 국제결제은행 (BIS)</h4>
+<ul>
+<li><strong>관점</strong>: 스테이블코인은 구조적 결함이 많아 미래 화폐 시스템의 기반이 될 수 없다.</li>
+<li><strong>근거</strong>: 가치 기준의 부재, 확장성 한계, 탈중앙화의 환상.</li>
+<li><strong>해법</strong>: 중앙은행 디지털화폐(CBDC)를 중심으로 안정적인 혁신을 추구해야 한다.</li>
+</ul>
+</div></div>
+<aside class="notes">
+<p>이러한 스테이블코인을 바라보는 시각은 크게 두 가지로 나뉩니다. 미국 재무부는 ’위험하니 우리 규제 틀 안으로 가져와서 관리하겠다’는 입장입니다. 스테이블코인 발행사를 은행처럼 취급하자는 것이 핵심입니다. 반면, 중앙은행들의 중앙은행 격인 국제결제은행, BIS는 다릅니다. ’근본적인 결함이 많아 믿을 수 없으니, 중앙은행이 직접 디지털 화폐, 즉 CBDC를 만들어야 한다’고 주장합니다. 이 두 시각이 현재 스테이블코인의 미래를 결정할 가장 중요한 흐름입니다. (1분 30초)</p>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+</section>
+<section id="part-3.-보고서들이-공통으로-경고하는-4대-리스크" class="slide level2">
+<h2>Part 3. 보고서들이 공통으로 경고하는 4대 리스크</h2>
+<blockquote>
+<p>“Same Activity, Same Risk, Same Regulation” (동일 행위, 동일 위험, 동일 규제) - FSB</p>
+</blockquote>
+<div class="columns">
+<div class="column" style="width:50%;">
+<h3 id="뱅크런-및-시스템-리스크">뱅크런 및 시스템 리스크</h3>
+<p>담보 부실 또는 신뢰 하락 시 대규모 인출 사태(디지털 뱅크런)가 발생하여 금융 시스템 전체로 충격이 확산될 수 있습니다.</p>
+<h3 id="규제-공백-및-불확실성">규제 공백 및 불확실성</h3>
+<p>국가별로 상이하고 단편적인 규제는 불법 자금 이동의 통로가 될 수 있으며, 향후 갑작스러운 규제 도입 시 사업의 존속 자체가 위협받을 수 있습니다.</p>
+</div><div class="column" style="width:50%;">
+<h3 id="운영-및-기술-리스크">운영 및 기술 리스크</h3>
+<p>스마트 컨트랙트 해킹, 사기, 그리고 거래소·수탁사 등 거래상대방의 파산은 직접적인 자산 손실로 이어질 수 있습니다.</p>
+<h3 id="시장-독과점-리스크">시장 독과점 리스크</h3>
+<p>소수의 대형 스테이블코인이 결제망을 장악할 경우, 데이터 독점과 시장의 불공정 경쟁을 초래하고 과도한 경제 권력을 갖게 될 수 있습니다.</p>
+</div></div>
+<aside class="notes">
+<p>그렇다면 보고서들이 공통적으로 지적하는 리스크는 무엇일까요? 네 가지로 요약할 수 있습니다. 첫째, 신뢰가 무너질 때 발생하는 ‘뱅크런’과 이것이 금융 시스템 전체로 번지는 ’시스템 리스크’입니다. 둘째, 국가마다 제각각인 ’규제 공백’ 문제입니다. 셋째, 해킹이나 거래소 파산 같은 ’운영 및 기술 리스크’입니다. 마지막으로, 소수 기업이 시장을 장악하는 ’독과점 리스크’입니다. 금융안정위원회(FSB)가 말한 “동일 행위, 동일 위험, 동일 규제” 원칙이 바로 이러한 리스크들을 관리해야 한다는 의미입니다. (2분)</p>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+</section>
+<section id="part-4.-리스크-너머의-기회-산업의-시각" class="slide level2">
+<h2>Part 4. 리스크 너머의 기회: 산업의 시각</h2>
+<blockquote>
+<p>그럼에도 불구하고, 왜 시장은 스테이블코인에 주목하는가?</p>
+</blockquote>
+<ul>
+<li><strong>국경 간 결제 혁신 (Cross-border Payments)</strong>
+<ul>
+<li>딜로이트와 올리버 와이만 보고서는 기존 금융 시스템의 비효율적인 중개 과정을 제거하여, <strong>저렴하고 빠른</strong> 글로벌 송금 및 무역 결제가 가능해진다고 분석합니다.</li>
+</ul></li>
+<li><strong>기업 자금 관리 효율화 (Corporate Treasury)</strong>
+<ul>
+<li>24시간 365일 운영되는 스테이블코인 네트워크를 통해 기업은 유동성을 효율적으로 관리하고, 실시간으로 자금을 운용할 수 있습니다.</li>
+</ul></li>
+<li><strong>새로운 금융 서비스의 기반 (Foundation for New Services)</strong>
+<ul>
+<li>자산 토큰화, 프로그래밍 가능한 돈 등 미래 금융 서비스의 핵심 인프라로서의 가능성을 가집니다. 메사리(Messari)는 이를 기반으로 한 다양한 수익 창출 모델이 등장할 것으로 예측합니다.</li>
+</ul></li>
+</ul>
+<aside class="notes">
+<p>하지만 리스크만 있는 것은 아닙니다. 딜로이트, 올리버 와이만 같은 컨설팅 회사들은 산업적 관점에서 스테이블코인의 ’기회’에 주목합니다. 가장 큰 기회는 ’국경 간 결제 혁신’입니다. 며칠씩 걸리고 비쌌던 해외 송금을 거의 실시간으로 저렴하게 처리할 수 있습니다. 또한, 24시간 작동하는 특성 덕분에 기업의 자금 관리 효율을 극대화할 수 있고, ’프로그래밍 가능한 돈’으로서 미래 금융 서비스의 중요한 기반이 될 수 있습니다. (1분 30초)</p>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+</section>
+<section id="part-5.-기업의-활용-전략-4가지-핵심-고려사항" class="slide level2">
+<h2>Part 5. 기업의 활용 전략: 4가지 핵심 고려사항</h2>
+<blockquote>
+<p>스테이블코인을 비즈니스에 도입하기 전, 무엇을 점검해야 하는가?</p>
+</blockquote>
+<ol type="1">
+<li><strong>발행사 실사 (Due Diligence on Issuer)</strong>
+<ul>
+<li>어떤 코인인지보다 <strong>‘누가, 어떻게’</strong> 관리하는지가 중요합니다. 준비금 구성, 회계 감사 여부, 규제 준수 현황을 반드시 확인해야 합니다.</li>
+</ul></li>
+<li><strong>규제 동향 모니터링 (Regulatory Monitoring)</strong>
+<ul>
+<li>단순 뉴스가 아닌 <strong>‘핵심 경영 변수’</strong> 로 취급해야 합니다. 미국과 유럽의 입법 동향에 따라 사업 모델의 존속이 결정될 수 있습니다.</li>
+</ul></li>
+<li><strong>비상 계획 수립 (Contingency Planning)</strong>
+<ul>
+<li><strong>디페깅(가치 이탈)</strong> 및 <strong>거래상대방 파산</strong> 가능성에 대비한 유동성 관리 계획과 자산 분산 전략이 필수적입니다.</li>
+</ul></li>
+<li><strong>회계 및 법적 처리 방안 명확화 (Accounting &amp; Legal Clarity)</strong>
+<ul>
+<li><strong>’현금성 자산’인가, ’디지털 자산’인가?</strong> 회계 처리 기준을 명확히 하고, 예금자 보호 같은 법적 안전장치가 없다는 점을 인지해야 합니다.</li>
+</ul></li>
+</ol>
+<aside class="notes">
+<p>이러한 기회와 리스크 속에서, 만약 기업이 스테이블코인을 활용하려 한다면 무엇을 주의해야 할까요? 네 가지 전략적 포인트를 제안합니다. 첫째, 코인 자체보다 ’발행사’의 신용과 투명성을 철저히 분석해야 합니다. 둘째, 규제 동향을 핵심 경영 변수로 인식하고 관리해야 합니다. 셋째, 가치 이탈이나 거래소 파산 같은 만일의 사태에 대비한 비상 계획이 있어야 합니다. 마지막으로, 회계 처리와 법적 리스크에 대해 명확한 내부 방침을 세워야 합니다. (2분)</p>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+</section>
+<section id="part-6.-결론-미래를-향한-줄다리기" class="slide level2">
+<h2>Part 6. 결론: 미래를 향한 줄다리기</h2>
+<blockquote>
+<p>혁신과 안정 사이, 스테이블코인의 미래는?</p>
+</blockquote>
+<ul>
+<li><strong>단기적 미래</strong>: <strong>규제 강화와 시장 재편</strong>
+<ul>
+<li>미국과 유럽을 중심으로 강력한 규제가 도입되면서, 규제를 준수하는 소수의 스테이블코인(예: USDC류) 중심으로 시장이 재편될 가능성이 높습니다.</li>
+</ul></li>
+<li><strong>장기적 미래</strong>: <strong>CBDC와의 공존 및 경쟁</strong>
+<ul>
+<li>중앙은행 디지털화폐(CBDC)가 등장하면, 민간 스테이블코인은 CBDC와 상호 보완하거나 특정 영역(예: DeFi, 글로벌 B2B 결제)에서 경쟁하는 형태로 공존할 것입니다.</li>
+</ul></li>
+<li><strong>핵심 전망</strong>: 스테이블코인은 단순한 암호화폐를 넘어 <strong>‘디지털 화폐 시스템’</strong> 의 주도권을 둘러싼 기술과 제도의 경쟁의 장이 되고 있습니다.</li>
+</ul>
+<aside class="notes">
+<p>결론입니다. 스테이블코인의 미래는 ‘혁신’과 ’안정’ 사이의 팽팽한 줄다리기 속에 있습니다. 단기적으로는 강력한 규제가 도입되며 시장이 재편될 것입니다. 장기적으로는 중앙은행이 발행하는 CBDC와 공존하며 경쟁하는 구도가 될 가능성이 높습니다. 결국 스테이블코인은 단순한 코인이 아니라, 미래 디지털 화폐 시스템의 주도권을 잡기 위한 거대한 경쟁의 서막을 열고 있다고 볼 수 있습니다. (1분)</p>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+</section>
+<section id="qa" class="slide level2">
+<h2>Q&amp;A</h2>
+<p>감사합니다.</p>
+<aside class="notes">
+<p>이상으로 발표를 마치겠습니다. 경청해주셔서 감사합니다. 질문 있으시면 받겠습니다. (30초)</p>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+
+</section>
+    </div>
+  <div class="quarto-auto-generated-content" style="display: none;">
+<div class="footer footer-default">
+
+</div>
+</div></div>
+
+  <script>window.backupDefine = window.define; window.define = undefined;</script>
+  <script src="stablecoin_presentation_files/libs/revealjs/dist/reveal.js"></script>
+  <!-- reveal.js plugins -->
+  <script src="stablecoin_presentation_files/libs/revealjs/plugin/quarto-line-highlight/line-highlight.js"></script>
+  <script src="stablecoin_presentation_files/libs/revealjs/plugin/pdf-export/pdfexport.js"></script>
+  <script src="stablecoin_presentation_files/libs/revealjs/plugin/reveal-menu/menu.js"></script>
+  <script src="stablecoin_presentation_files/libs/revealjs/plugin/reveal-menu/quarto-menu.js"></script>
+  <script src="stablecoin_presentation_files/libs/revealjs/plugin/reveal-chalkboard/plugin.js"></script>
+  <script src="stablecoin_presentation_files/libs/revealjs/plugin/quarto-support/support.js"></script>
+  
+
+  <script src="stablecoin_presentation_files/libs/revealjs/plugin/notes/notes.js"></script>
+  <script src="stablecoin_presentation_files/libs/revealjs/plugin/search/search.js"></script>
+  <script src="stablecoin_presentation_files/libs/revealjs/plugin/zoom/zoom.js"></script>
+  <script src="stablecoin_presentation_files/libs/revealjs/plugin/math/math.js"></script>
+  <script>window.define = window.backupDefine; window.backupDefine = undefined;</script>
+
+  <script>
+
+      // Full list of configuration options available at:
+      // https://revealjs.com/config/
+      Reveal.initialize({
+'controlsAuto': true,
+'previewLinksAuto': false,
+'pdfSeparateFragments': false,
+'autoAnimateEasing': "ease",
+'autoAnimateDuration': 1,
+'autoAnimateUnmatched': true,
+'jumpToSlide': true,
+'menu': {"side":"left","useTextContentForMissingTitles":true,"markers":false,"loadIcons":false,"custom":[{"title":"Tools","icon":"<i class=\"fas fa-gear\"></i>","content":"<ul class=\"slide-menu-items\">\n<li class=\"slide-tool-item active\" data-item=\"0\"><a href=\"#\" onclick=\"RevealMenuToolHandlers.fullscreen(event)\"><kbd>f</kbd> Fullscreen</a></li>\n<li class=\"slide-tool-item\" data-item=\"1\"><a href=\"#\" onclick=\"RevealMenuToolHandlers.speakerMode(event)\"><kbd>s</kbd> Speaker View</a></li>\n<li class=\"slide-tool-item\" data-item=\"2\"><a href=\"#\" onclick=\"RevealMenuToolHandlers.overview(event)\"><kbd>o</kbd> Slide Overview</a></li>\n<li class=\"slide-tool-item\" data-item=\"3\"><a href=\"#\" onclick=\"RevealMenuToolHandlers.togglePdfExport(event)\"><kbd>e</kbd> PDF Export Mode</a></li>\n<li class=\"slide-tool-item\" data-item=\"4\"><a href=\"#\" onclick=\"RevealMenuToolHandlers.toggleScrollView(event)\"><kbd>r</kbd> Scroll View Mode</a></li>\n<li class=\"slide-tool-item\" data-item=\"5\"><a href=\"#\" onclick=\"RevealMenuToolHandlers.toggleChalkboard(event)\"><kbd>b</kbd> Toggle Chalkboard</a></li>\n<li class=\"slide-tool-item\" data-item=\"6\"><a href=\"#\" onclick=\"RevealMenuToolHandlers.toggleNotesCanvas(event)\"><kbd>c</kbd> Toggle Notes Canvas</a></li>\n<li class=\"slide-tool-item\" data-item=\"7\"><a href=\"#\" onclick=\"RevealMenuToolHandlers.downloadDrawings(event)\"><kbd>d</kbd> Download Drawings</a></li>\n<li class=\"slide-tool-item\" data-item=\"8\"><a href=\"#\" onclick=\"RevealMenuToolHandlers.keyboardHelp(event)\"><kbd>?</kbd> Keyboard Help</a></li>\n</ul>"}],"openButton":true},
+'chalkboard': {"buttons":true},
+'smaller': false,
+ 
+        // Display controls in the bottom right corner
+        controls: false,
+
+        // Help the user learn the controls by providing hints, for example by
+        // bouncing the down arrow when they first encounter a vertical slide
+        controlsTutorial: false,
+
+        // Determines where controls appear, "edges" or "bottom-right"
+        controlsLayout: 'edges',
+
+        // Visibility rule for backwards navigation arrows; "faded", "hidden"
+        // or "visible"
+        controlsBackArrows: 'faded',
+
+        // Display a presentation progress bar
+        progress: true,
+
+        // Display the page number of the current slide
+        slideNumber: 'c/t',
+
+        // 'all', 'print', or 'speaker'
+        showSlideNumber: 'all',
+
+        // Add the current slide number to the URL hash so that reloading the
+        // page/copying the URL will return you to the same slide
+        hash: true,
+
+        // Start with 1 for the hash rather than 0
+        hashOneBasedIndex: false,
+
+        // Flags if we should monitor the hash and change slides accordingly
+        respondToHashChanges: true,
+
+        // Push each slide change to the browser history
+        history: true,
+
+        // Enable keyboard shortcuts for navigation
+        keyboard: true,
+
+        // Enable the slide overview mode
+        overview: true,
+
+        // Disables the default reveal.js slide layout (scaling and centering)
+        // so that you can use custom CSS layout
+        disableLayout: false,
+
+        // Vertical centering of slides
+        center: false,
+
+        // Enables touch navigation on devices with touch input
+        touch: true,
+
+        // Loop the presentation
+        loop: false,
+
+        // Change the presentation direction to be RTL
+        rtl: false,
+
+        // see https://revealjs.com/vertical-slides/#navigation-mode
+        navigationMode: 'linear',
+
+        // Randomizes the order of slides each time the presentation loads
+        shuffle: false,
+
+        // Turns fragments on and off globally
+        fragments: true,
+
+        // Flags whether to include the current fragment in the URL,
+        // so that reloading brings you to the same fragment position
+        fragmentInURL: false,
+
+        // Flags if the presentation is running in an embedded mode,
+        // i.e. contained within a limited portion of the screen
+        embedded: false,
+
+        // Flags if we should show a help overlay when the questionmark
+        // key is pressed
+        help: true,
+
+        // Flags if it should be possible to pause the presentation (blackout)
+        pause: true,
+
+        // Flags if speaker notes should be visible to all viewers
+        showNotes: false,
+
+        // Global override for autoplaying embedded media (null/true/false)
+        autoPlayMedia: null,
+
+        // Global override for preloading lazy-loaded iframes (null/true/false)
+        preloadIframes: null,
+
+        // Number of milliseconds between automatically proceeding to the
+        // next slide, disabled when set to 0, this value can be overwritten
+        // by using a data-autoslide attribute on your slides
+        autoSlide: 0,
+
+        // Stop auto-sliding after user input
+        autoSlideStoppable: true,
+
+        // Use this method for navigation when auto-sliding
+        autoSlideMethod: null,
+
+        // Specify the average time in seconds that you think you will spend
+        // presenting each slide. This is used to show a pacing timer in the
+        // speaker view
+        defaultTiming: null,
+
+        // Enable slide navigation via mouse wheel
+        mouseWheel: false,
+
+        // The display mode that will be used to show slides
+        display: 'block',
+
+        // Hide cursor if inactive
+        hideInactiveCursor: true,
+
+        // Time before the cursor is hidden (in ms)
+        hideCursorTime: 5000,
+
+        // Opens links in an iframe preview overlay
+        previewLinks: false,
+
+        // Transition style (none/fade/slide/convex/concave/zoom)
+        transition: 'slide',
+
+        // Transition speed (default/fast/slow)
+        transitionSpeed: 'default',
+
+        // Transition style for full page slide backgrounds
+        // (none/fade/slide/convex/concave/zoom)
+        backgroundTransition: 'none',
+
+        // Number of slides away from the current that are visible
+        viewDistance: 3,
+
+        // Number of slides away from the current that are visible on mobile
+        // devices. It is advisable to set this to a lower number than
+        // viewDistance in order to save resources.
+        mobileViewDistance: 2,
+
+        // The "normal" size of the presentation, aspect ratio will be preserved
+        // when the presentation is scaled to fit different resolutions. Can be
+        // specified using percentage units.
+        width: 1050,
+
+        height: 700,
+
+        // Factor of the display size that should remain empty around the content
+        margin: 0.1,
+
+        math: {
+          mathjax: 'https://cdn.jsdelivr.net/npm/mathjax@2.7.9/MathJax.js',
+          config: 'TeX-AMS_HTML-full',
+          tex2jax: {
+            inlineMath: [['\\(','\\)']],
+            displayMath: [['\\[','\\]']],
+            balanceBraces: true,
+            processEscapes: false,
+            processRefs: true,
+            processEnvironments: true,
+            preview: 'TeX',
+            skipTags: ['script','noscript','style','textarea','pre','code'],
+            ignoreClass: 'tex2jax_ignore',
+            processClass: 'tex2jax_process'
+          },
+        },
+
+        // reveal.js plugins
+        plugins: [QuartoLineHighlight, PdfExport, RevealMenu, RevealChalkboard, QuartoSupport,
+
+          RevealMath,
+          RevealNotes,
+          RevealSearch,
+          RevealZoom
+        ]
+      });
+    </script>
+    <script id="quarto-html-after-body" type="application/javascript">
+      window.document.addEventListener("DOMContentLoaded", function (event) {
+        const tabsets =  window.document.querySelectorAll(".panel-tabset-tabby")
+        tabsets.forEach(function(tabset) {
+          const tabby = new Tabby('#' + tabset.id);
+        });
+        const isCodeAnnotation = (el) => {
+          for (const clz of el.classList) {
+            if (clz.startsWith('code-annotation-')) {                     
+              return true;
+            }
+          }
+          return false;
+        }
+        const onCopySuccess = function(e) {
+          // button target
+          const button = e.trigger;
+          // don't keep focus
+          button.blur();
+          // flash "checked"
+          button.classList.add('code-copy-button-checked');
+          var currentTitle = button.getAttribute("title");
+          button.setAttribute("title", "복사완료!");
+          let tooltip;
+          if (window.bootstrap) {
+            button.setAttribute("data-bs-toggle", "tooltip");
+            button.setAttribute("data-bs-placement", "left");
+            button.setAttribute("data-bs-title", "복사완료!");
+            tooltip = new bootstrap.Tooltip(button, 
+              { trigger: "manual", 
+                customClass: "code-copy-button-tooltip",
+                offset: [0, -8]});
+            tooltip.show();    
+          }
+          setTimeout(function() {
+            if (tooltip) {
+              tooltip.hide();
+              button.removeAttribute("data-bs-title");
+              button.removeAttribute("data-bs-toggle");
+              button.removeAttribute("data-bs-placement");
+            }
+            button.setAttribute("title", currentTitle);
+            button.classList.remove('code-copy-button-checked');
+          }, 1000);
+          // clear code selection
+          e.clearSelection();
+        }
+        const getTextToCopy = function(trigger) {
+          const outerScaffold = trigger.parentElement.cloneNode(true);
+          const codeEl = outerScaffold.querySelector('code');
+          for (const childEl of codeEl.children) {
+            if (isCodeAnnotation(childEl)) {
+              childEl.remove();
+            }
+          }
+          return codeEl.innerText;
+        }
+        const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+          text: getTextToCopy
+        });
+        clipboard.on('success', onCopySuccess);
+        if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+          const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+            text: getTextToCopy,
+            container: window.document.getElementById('quarto-embedded-source-code-modal')
+          });
+          clipboardModal.on('success', onCopySuccess);
+        }
+          var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+          var mailtoRegex = new RegExp(/^mailto:/);
+            var filterRegex = new RegExp('/' + window.location.host + '/');
+          var isInternal = (href) => {
+              return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+          }
+          // Inspect non-navigation links and adorn them if external
+         var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+          for (var i=0; i<links.length; i++) {
+            const link = links[i];
+            if (!isInternal(link.href)) {
+              // undo the damage that might have been done by quarto-nav.js in the case of
+              // links that we want to consider external
+              if (link.dataset.originalHref !== undefined) {
+                link.href = link.dataset.originalHref;
+              }
+            }
+          }
+        function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+          const config = {
+            allowHTML: true,
+            maxWidth: 500,
+            delay: 100,
+            arrow: false,
+            appendTo: function(el) {
+                return el.closest('section.slide') || el.parentElement;
+            },
+            interactive: true,
+            interactiveBorder: 10,
+            theme: 'light-border',
+            placement: 'bottom-start',
+          };
+          if (contentFn) {
+            config.content = contentFn;
+          }
+          if (onTriggerFn) {
+            config.onTrigger = onTriggerFn;
+          }
+          if (onUntriggerFn) {
+            config.onUntrigger = onUntriggerFn;
+          }
+            config['offset'] = [0,0];
+            config['maxWidth'] = 700;
+          window.tippy(el, config); 
+        }
+        const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+        for (var i=0; i<noterefs.length; i++) {
+          const ref = noterefs[i];
+          tippyHover(ref, function() {
+            // use id or data attribute instead here
+            let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+            try { href = new URL(href).hash; } catch {}
+            const id = href.replace(/^#\/?/, "");
+            const note = window.document.getElementById(id);
+            if (note) {
+              return note.innerHTML;
+            } else {
+              return "";
+            }
+          });
+        }
+        const findCites = (el) => {
+          const parentEl = el.parentElement;
+          if (parentEl) {
+            const cites = parentEl.dataset.cites;
+            if (cites) {
+              return {
+                el,
+                cites: cites.split(' ')
+              };
+            } else {
+              return findCites(el.parentElement)
+            }
+          } else {
+            return undefined;
+          }
+        };
+        var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+        for (var i=0; i<bibliorefs.length; i++) {
+          const ref = bibliorefs[i];
+          const citeInfo = findCites(ref);
+          if (citeInfo) {
+            tippyHover(citeInfo.el, function() {
+              var popup = window.document.createElement('div');
+              citeInfo.cites.forEach(function(cite) {
+                var citeDiv = window.document.createElement('div');
+                citeDiv.classList.add('hanging-indent');
+                citeDiv.classList.add('csl-entry');
+                var biblioDiv = window.document.getElementById('ref-' + cite);
+                if (biblioDiv) {
+                  citeDiv.innerHTML = biblioDiv.innerHTML;
+                }
+                popup.appendChild(citeDiv);
+              });
+              return popup.innerHTML;
+            });
+          }
+        }
+      });
+      </script>
+    
+
+</body></html>
